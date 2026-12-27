@@ -44,6 +44,6 @@ Déposez vos documents : OkBruno installe votre entreprise, vos clients, vos pri
 
 <div align="center">
 
-**[okbruno.com](https://okbruno.com)** · [Devis par IA](https://okbruno.com/fonctionnalites/devis-ia) · [Facturation](https://okbruno.com/fonctionnalites/facturation) · [LinkedIn](https://www.linkedin.com/company/okbruno/) · [YouTube](https://www.youtube.com/@okbruno_com)
+**[okbruno.com](https://okbruno.com)** · [Devis par IA](https://okbruno.com/fonctionnalites/devis-ia) · [Facturation](https://okbruno.com/fonctionnalites/facturation) · [LinkedIn](https://www.linkedin.com/company/okbruno/) · [Facebook](https://www.facebook.com/profile.php?id=61598044204453) · [YouTube](https://www.youtube.com/@okbruno_com)
 
 </div>
